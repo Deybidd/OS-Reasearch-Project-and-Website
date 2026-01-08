@@ -1,0 +1,348 @@
+/* 
+Colors
+#424C55 Charcoal Blue
+#D1CCDC Lavender Gray
+#F5EDF0 Lavender Blush
+#886F68 Taupe
+#3D2C2E Deep Mocha
+*/
+html {
+	scroll-behavior: smooth;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	font-family: monospace;
+}
+
+body {
+	background-color: #d1ccdc;
+}
+
+/* * HEADER */
+#navbar {
+	height: 7rem;
+	background-color: #424c55;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+}
+
+#navbar >#headerTitle {
+	font-size: 3rem;
+	color: #d1ccdc;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.os-text {
+	display: inline;
+}
+
+.vs {
+	display: inline;
+	font-size: 1.5rem;
+}
+
+.nav-link {
+	text-decoration: none;
+	color: inherit;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	transition: transform 0.2s ease;
+}
+
+/* * HORIZONTAL RULES */
+hr {
+	border: none;
+	height: 2px;
+	background: linear-gradient(to right, transparent, #424c55, transparent);
+	margin: 6rem auto 12rem auto;
+	width: 80%;
+	display: block;
+}
+
+/* * MAIN BODY CONTAINER */
+#mainBody {
+	padding: 4rem 12rem 0 12rem;
+}
+
+
+
+/* * OS DEFINITION */
+#OS_Definition {
+	margin: 0 0 15rem 0;
+}
+
+#mainBody > #OS_Definition > h1 {
+	margin: 0 0 1rem 0;
+	font-size: 2.5rem;
+}
+
+#mainBody > #OS_Definition > .container {
+	background: #f5edf0;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	font-size: 1.25rem;
+}
+
+.container > p > span {
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+/* * WINDOWS */
+#Windows-OS {
+	margin: 0 0 4rem 0;
+}
+
+#mainBody > #Windows-OS > .title {
+	display: flex;
+	align-items: center;
+	margin: 0 0 1rem 0;
+}
+
+#mainBody > #Windows-OS > .title > h1 {
+	margin: 0 0 0 1rem;
+	font-size: 2.5rem;
+}
+
+#mainBody > #Windows-OS > .container {
+	background: #f5edf0;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	font-size: 1.25rem;
+}
+
+#mainBody > #Windows-OS > .container > p > span {
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+/* * MACOS */
+#Mac-OS {
+	margin: 0 0 4rem 0;
+}
+
+#mainBody > #Mac-OS > .title {
+	display: flex;
+	align-items: center;
+	margin: 0 0 1rem 0;
+}
+
+#mainBody > #Mac-OS > .title > h1 {
+	margin: 0 0 0 1rem;
+	font-size: 2.5rem;
+}
+
+#mainBody > #Mac-OS > .container {
+	background: #f5edf0;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	font-size: 1.25rem;
+}
+
+#mainBody > #Mac-OS > .container > p > span {
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+/* * LINUX */
+#Linux-OS {
+	margin: 0 0 15rem 0;
+}
+
+#mainBody > #Linux-OS > .title {
+	display: flex;
+	align-items: center;
+	margin: 0 0 1rem 0;
+}
+
+#mainBody > #Linux-OS > .title > h1 {
+	margin: 0 0 0 1rem;
+	font-size: 2.5rem;
+}
+
+#mainBody > #Linux-OS > .container {
+	background: #f5edf0;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	font-size: 1.25rem;
+}
+
+#mainBody > #Linux-OS > .container > p > span {
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+/* * CHART STYLES */
+.chart-container {
+	background: #f5edf0;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	margin: 0 0 4rem 0;
+}
+
+.chart-container h2 {
+	margin: 0 0 1.5rem 0;
+	font-size: 2rem;
+	color: #424c55;
+}
+
+.chart-controls {
+	display: flex;
+	gap: 2rem;
+	margin-bottom: 2rem;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.toggle-switch {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	cursor: pointer;
+	position: relative;
+}
+
+.color-indicator-windows, .color-indicator-macos, .color-indicator-linux {
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	border: 2px solid #fff;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.color-indicator-windows {
+	background-color: #0078d4;
+}
+
+.color-indicator-macos {
+	background-color: #555555;
+}
+
+.color-indicator-linux {
+	background-color: #fcc624;
+}
+
+
+.toggle-switch input[type="checkbox"] {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.toggle-switch .slider {
+	position: relative;
+	display: inline-block;
+	width: 50px;
+	height: 24px;
+	background-color: #ccc;
+	border-radius: 24px;
+	transition: 0.3s;
+}
+
+.toggle-switch .slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	border-radius: 50%;
+	transition: 0.3s;
+}
+
+.toggle-switch input:checked + .slider {
+	background-color: #0078d4;
+}
+
+.toggle-switch input:checked + .slider:before {
+	transform: translateX(26px);
+}
+
+.toggle-switch .label-text {
+	font-weight: bold;
+	color: #424c55;
+	font-size: 1rem;
+}
+
+#osChart {
+	max-height: 400px;
+}
+
+.chart-container p {
+	margin-top: 1rem;
+	text-align: center;
+}
+
+.chart-container a {
+	color: #0078d4;
+	text-decoration: none;
+}
+
+.chart-container a:hover {
+	text-decoration: underline;
+}
+
+/* * REFERENCES */
+
+
+/* * FOOTER */
+footer {
+	background-color: #424c55;
+	color: #f5edf0;
+	margin: 0 0 0 0;
+	width: full;
+}
+
+footer .footer-container p {
+	color: #f5edf0;
+	text-align: center;
+	padding: 1rem;
+}
+
+/* * RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+	.os-text {
+		display: none;
+	}
+
+	#mainBody {
+		padding: 4rem 2rem 0 2rem;
+	}
+
+	.chart-controls {
+		gap: 1rem;
+	}
+
+	.toggle-switch {
+		font-size: 0.9rem;
+	}
+
+	.toggle-switch .slider {
+		width: 40px;
+		height: 20px;
+	}
+
+	.toggle-switch .slider:before {
+		height: 14px;
+		width: 14px;
+		left: 3px;
+		bottom: 3px;
+	}
+
+	.toggle-switch input:checked + .slider:before {
+		transform: translateX(20px);
+	}
+}
